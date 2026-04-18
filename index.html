@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Makayla Piluso · Design Once, Sell Forever</title>
+<meta name="description" content="The system Makayla used to build a million-dollar digital product business on Etsy. Apply for the POD Profit Collective.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#140d10;--bg-2:#1d1216;--surface:#261a1e;--line:rgba(232,190,162,.12);
+--text:#f6ecdf;--muted:#b59c8a;--rose:#c69378;--rose-2:#e8beaa;--champagne:#f3d7b5;--accent:#9a6551;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(circle,rgba(232,190,162,.03) 1px,transparent 1px);background-size:28px 28px;pointer-events:none;z-index:0}
+body::after{content:'';position:fixed;top:-25%;left:-10%;width:75%;height:75%;background:radial-gradient(circle,rgba(198,147,120,.09) 0%,transparent 60%);pointer-events:none;z-index:0}
+.grain{position:fixed;inset:0;background-image:linear-gradient(180deg,transparent 0%,rgba(20,13,16,.3) 100%);pointer-events:none;z-index:0}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+nav{padding:28px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(20,13,16,.92);backdrop-filter:blur(14px);z-index:100}
+.nav-inner{display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:'Playfair Display',serif;font-weight:700;font-size:24px;letter-spacing:-.02em}
+.logo em{font-style:italic;font-weight:500;background:linear-gradient(135deg,var(--rose) 0%,var(--champagne) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-cta{padding:10px 22px;background:linear-gradient(135deg,var(--rose) 0%,var(--rose-2) 100%);color:#140d10;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px}
+section{padding:100px 0;position:relative}
+.eyebrow{display:inline-block;padding:6px 16px;background:rgba(198,147,120,.1);border:1px solid rgba(198,147,120,.3);border-radius:20px;font-size:12px;font-weight:600;color:var(--rose-2);letter-spacing:.18em;text-transform:uppercase;margin-bottom:24px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(44px,6vw,80px);font-weight:700;line-height:1.03;letter-spacing:-.03em;margin-bottom:28px}
+h1 em{font-style:italic;background:linear-gradient(135deg,var(--rose) 0%,var(--champagne) 70%,var(--rose-2) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,50px);font-weight:700;line-height:1.12;letter-spacing:-.02em;margin-bottom:20px}
+h2 em{font-style:italic;color:var(--rose-2)}
+h3{font-size:22px;font-weight:700;margin-bottom:14px;letter-spacing:-.01em}
+p{color:var(--muted);font-size:17px;max-width:680px}
+.hero{padding-top:80px;text-align:center}
+.hero p{font-size:20px;margin:0 auto 40px;max-width:720px}
+.cta-primary{display:inline-block;padding:18px 40px;background:linear-gradient(135deg,var(--rose) 0%,var(--rose-2) 100%);color:#140d10;text-decoration:none;border-radius:999px;font-weight:700;font-size:16px;box-shadow:0 10px 40px rgba(198,147,120,.28);transition:.2s;letter-spacing:.01em}
+.cta-primary:hover{transform:translateY(-2px);box-shadow:0 14px 50px rgba(198,147,120,.4)}
+.vsl-box{max-width:920px;margin:60px auto;aspect-ratio:16/9;background:linear-gradient(135deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:20px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.vsl-box::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at center,rgba(198,147,120,.1) 0%,transparent 60%)}
+.vsl-label{position:absolute;top:20px;left:24px;font-size:11px;color:var(--muted);letter-spacing:.15em;text-transform:uppercase}
+.play-btn{width:92px;height:92px;border-radius:50%;background:rgba(198,147,120,.18);border:2px solid var(--rose-2);display:flex;align-items:center;justify-content:center;z-index:1}
+.play-btn svg{width:32px;height:32px;fill:var(--champagne);margin-left:4px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin:80px 0 0;padding:44px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat-num{font-family:'Playfair Display',serif;font-size:42px;font-weight:700;background:linear-gradient(135deg,var(--rose) 0%,var(--champagne) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.03em}
+.stat-label{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.14em;margin-top:8px}
+.problem-grid,.pillar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:50px}
+.card{padding:36px;background:linear-gradient(180deg,var(--surface) 0%,var(--bg-2) 100%);border:1px solid var(--line);border-radius:20px;transition:.3s}
+.card:hover{border-color:rgba(198,147,120,.35);transform:translateY(-4px)}
+.card-num{font-size:12px;color:var(--rose-2);font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px}
+.card h3{color:var(--text)}
+.card p{font-size:15px}
+.divider{height:1px;background:linear-gradient(90deg,transparent 0%,var(--line) 50%,transparent 100%)}
+.lead-capture{background:linear-gradient(135deg,rgba(198,147,120,.1) 0%,rgba(243,215,181,.04) 100%);border:1px solid rgba(198,147,120,.25);border-radius:28px;padding:70px 60px;text-align:center;margin:80px 0}
+.lead-capture h2{max-width:640px;margin:0 auto 20px}
+.form-row{display:flex;gap:12px;max-width:520px;margin:36px auto 0}
+.form-row input{flex:1;padding:18px 22px;background:var(--bg);border:1px solid var(--line);border-radius:999px;color:var(--text);font-size:15px;font-family:inherit}
+.form-row input:focus{outline:none;border-color:var(--rose-2)}
+.form-row button{padding:18px 32px;background:linear-gradient(135deg,var(--rose) 0%,var(--rose-2) 100%);color:#140d10;border:none;border-radius:999px;font-weight:700;font-size:15px;cursor:pointer;font-family:inherit;letter-spacing:.01em}
+.offer-box{background:linear-gradient(135deg,#1b1216 0%,#291b22 100%);border:1px solid rgba(198,147,120,.28);border-radius:28px;padding:60px;margin-top:40px}
+.offer-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+.offer-price{font-family:'Playfair Display',serif;font-size:48px;font-weight:700;background:linear-gradient(135deg,var(--rose) 0%,var(--champagne) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:-.02em;line-height:1.1}
+.offer-price small{display:block;font-size:16px;font-style:italic;color:var(--muted);font-weight:400;-webkit-text-fill-color:var(--muted);margin-top:8px;letter-spacing:.01em;font-family:'Inter',sans-serif}
+.feature-list{list-style:none;margin-top:24px}
+.feature-list li{padding:12px 0;color:var(--text);display:flex;align-items:flex-start;gap:14px;font-size:15px}
+.feature-list li::before{content:'✓';color:var(--champagne);font-weight:700;flex-shrink:0;font-size:16px}
+.proof-card{background:rgba(198,147,120,.08);border:1px solid rgba(198,147,120,.22);border-radius:22px;padding:32px;text-align:center}
+.proof-card .eyebrow{margin-bottom:14px}
+.faq-item{border-bottom:1px solid var(--line);padding:26px 0;cursor:pointer}
+.faq-q{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:18px;color:var(--text)}
+.faq-plus{width:26px;height:26px;position:relative;flex-shrink:0}
+.faq-plus::before,.faq-plus::after{content:'';position:absolute;background:var(--rose-2);top:50%;left:50%;transition:.3s}
+.faq-plus::before{width:14px;height:2px;transform:translate(-50%,-50%)}
+.faq-plus::after{width:2px;height:14px;transform:translate(-50%,-50%)}
+.faq-item.open .faq-plus::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0}
+.faq-a{max-height:0;overflow:hidden;transition:.3s}
+.faq-item.open .faq-a{max-height:320px;padding-top:14px}
+.footer{padding:60px 0;border-top:1px solid var(--line);text-align:center}
+.footer p{margin:0 auto;font-size:14px}
+@media(max-width:768px){
+.problem-grid,.pillar-grid,.stats{grid-template-columns:1fr}
+.offer-grid{grid-template-columns:1fr}
+.lead-capture,.offer-box{padding:44px 24px}
+.form-row{flex-direction:column}
+section{padding:70px 0}
+.stats{gap:24px;padding:32px 0}
+}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s}
+.reveal.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+
+<nav>
+<div class="container nav-inner">
+<div class="logo">money with <em>mak</em></div>
+<a href="#apply" class="nav-cta">Apply Now</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow reveal">POD PROFIT COLLECTIVE</div>
+<h1 class="reveal">Design Once. <em>Sell Forever.</em><br>Build A Digital Product<br>Business From Your Laptop.</h1>
+<p class="reveal">One printable. Sold 2,300 times. Designed in 22 minutes. This is the exact system I've used to build a million-dollar digital product business on Etsy, and the one my team can install for you inside the Collective.</p>
+<div class="vsl-box reveal">
+<div class="vsl-label">VSL PREVIEW · 6-9 MIN</div>
+<div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+</div>
+<a href="#apply" class="cta-primary reveal">Apply For The Collective</a>
+<div class="stats reveal">
+<div><div class="stat-num">289K</div><div class="stat-label">Instagram</div></div>
+<div><div class="stat-num">551K</div><div class="stat-label">TikTok</div></div>
+<div><div class="stat-num">Top 1%</div><div class="stat-label">Printify Affiliate</div></div>
+<div><div class="stat-num">$1M+</div><div class="stat-label">POD Revenue</div></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE REAL PROBLEM</div>
+<h2 class="reveal">Most Digital Product Shops<br>Never Cross <em>$300 A Month</em></h2>
+<p class="reveal" style="font-size:18px">It isn't a talent problem. It isn't a traffic problem. It's one of these three, almost every single time.</p>
+<div class="problem-grid">
+<div class="card reveal"><div class="card-num">Mistake 01</div><h3>Wrong Niche</h3><p>You picked something you love instead of something Etsy shoppers are actively typing into the search bar. Passion without demand stays at zero sales forever.</p></div>
+<div class="card reveal"><div class="card-num">Mistake 02</div><h3>Unreadable Listings</h3><p>Your product might be beautiful, but if your title, tags, and attributes don't match what buyers search for, Etsy's algorithm never shows it. Silent store syndrome.</p></div>
+<div class="card reveal"><div class="card-num">Mistake 03</div><h3>No Product Ladder</h3><p>You have one product at $7. You'd need 400 sales a month to hit $3K. One product is a lottery ticket. A ladder is a business.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="eyebrow reveal">THE FRAMEWORK</div>
+<h2 class="reveal">The Design-Once-Sell-Forever Method,<br>Built In <em>3 Pillars</em></h2>
+<div class="pillar-grid">
+<div class="card reveal"><div class="card-num">Pillar 1</div><h3>Niche + Research</h3><p>The exact 4-filter system I use to pick a niche before I design a single file. Demand, margin, competition, and seasonality, in that order.</p></div>
+<div class="card reveal"><div class="card-num">Pillar 2</div><h3>Listings That Rank</h3><p>Title formulas, 13-tag strategy, and the 4 hidden attributes most sellers leave blank. Etsy does the traffic. You do the design.</p></div>
+<div class="card reveal"><div class="card-num">Pillar 3</div><h3>The Ladder Stack</h3><p>A $7 entry product, a $37 expansion pack, a $197 template library. Same niche, same audience, triple the revenue.</p></div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container">
+<div class="lead-capture reveal">
+<div class="eyebrow">FREE GUIDE</div>
+<h2>The <em>Etsy Starter Four</em>.<br>The Exact Products I'd Upload First Today.</h2>
+<p style="margin:0 auto">The four digital products I'd list in a brand new Etsy shop if I were starting over tomorrow, with tags, pricing, and the first-week checklist. No upsell wall.</p>
+<form class="form-row" onsubmit="event.preventDefault();alert('Check your inbox. The Starter Four is on its way.')">
+<input type="email" placeholder="Enter your email" required>
+<button type="submit">Send It To Me</button>
+</form>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section id="apply">
+<div class="container">
+<div class="eyebrow reveal">THE PROGRAM</div>
+<h2 class="reveal">POD Profit <em>Collective</em></h2>
+<div class="offer-box reveal">
+<div class="offer-grid">
+<div>
+<div class="offer-price">Application Based<small>Payment plans available · Investment discussed on the qualification call</small></div>
+<p style="margin-top:20px">The only program where I walk women through the same niche, listing, and ladder system I run in my own shop. Group coaching, a tight cohort, and a real community of sellers actually selling. Investment is covered on the qualification call. Most accepted members take advantage of the payment plan.</p>
+<ul class="feature-list">
+<li>Niche selection framework + vetted niche library</li>
+<li>Full Etsy listing builder (titles, tags, attributes)</li>
+<li>Ladder architecture: $7 entry, $37 expansion, $197 library</li>
+<li>Live weekly office hours with me</li>
+<li>Private cohort community (not a 5,000-person Discord)</li>
+<li>Printify + digital product design walkthroughs</li>
+<li>Shop audit and monthly listing feedback</li>
+</ul>
+</div>
+<div>
+<div class="proof-card">
+<div class="eyebrow">PROOF</div>
+<h3 style="margin-bottom:12px">One File. 2,300 Sales.</h3>
+<p style="margin:0 auto 24px">Designed in 22 minutes. Listed once. Sold every week for two years. One product out of 47 in my shop.</p>
+<a href="#apply" class="cta-primary" style="width:100%">Apply Now</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+<div class="container" style="max-width:860px">
+<div class="eyebrow reveal">FAQ</div>
+<h2 class="reveal">Common <em>Questions</em></h2>
+<div style="margin-top:40px">
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Do I need to be on camera or go viral?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>No. The whole system runs on Etsy search traffic. You design files, list them correctly, and Etsy feeds you buyers. No TikTok dances, no reels strategy required.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>How long until my shop makes money?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>First sale usually inside the first 30 days once your listings are live and your tags are right. Most members hit consistent daily sales between weeks 6 and 10.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Do I need design experience?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>No. Most of the files we design use free tools like Canva and Procreate. If you can drag a text box, you can design a product in this niche.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>What's the time commitment?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>About 5-8 hours a week during the first 60 days, then 2-3 hours a week once your shop is established. This is a business, not a vibe, but it fits around a 9-5 or a nap schedule.</p></div>
+</div>
+<div class="faq-item reveal" onclick="this.classList.toggle('open')">
+<div class="faq-q"><span>Who is this NOT for?</span><div class="faq-plus"></div></div>
+<div class="faq-a"><p>Anyone looking for a guaranteed overnight outcome, or anyone who wants to buy a course and never open it. The Collective is a program with real accountability. If you want to execute, it's a fit. If you want to collect more files, it's not.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="text-align:center">
+<div class="container">
+<h2 class="reveal">Your Shop, <em>Finally Working.</em></h2>
+<p class="reveal" style="margin:20px auto 40px">Application review takes 48 hours. If you're a fit, we'll schedule a qualification call. If not, the free Starter Four will still move your shop forward.</p>
+<a href="#apply" class="cta-primary reveal">Apply Now</a>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<p>© 2026 Makayla Piluso · Money With Mak. All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(e=>obs.observe(e));
+</script>
+</body>
+</html>
